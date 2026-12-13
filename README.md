@@ -22,18 +22,7 @@ Autumn is an intelligent, privacy-focused conversational AI platform powered by 
 
 ---
 
-## 🔑 Default Credentials
 
-When first deployed, the database automatically seeds the initial administrator account:
-
-| Role | Username / Email | Password |
-|------|------------------|----------|
-| **Admin** | `bhavya05@mail.com` | `12345` |
-| **User** | `testuser@autumn.ai` | `12345` |
-
-*(You can change your password anytime in the user settings or admin dashboard.)*
-
----
 
 ## Table of Contents
 
