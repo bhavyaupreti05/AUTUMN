@@ -1,12 +1,3 @@
----
-title: Autumn AI Chatbot
-emoji: 🍂
-colorFrom: yellow
-colorTo: red
-sdk: docker
-app_port: 7860
-pinned: false
----
 
 # Autumn — Local AI Chatbot with Advanced RAG
 
